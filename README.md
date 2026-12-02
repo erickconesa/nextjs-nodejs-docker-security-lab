@@ -11,6 +11,17 @@
 ![Security](https://img.shields.io/badge/Security-Hardening-orange?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Validated-success?style=for-the-badge)
 
+
+## Project Documentation
+
+| Section | Description |
+|---|---|
+| [Technical Implementation](docs/implementation.md) | Detailed architecture, deployment and technical validation |
+| [Configuration Reference](configs/README.md) | Backend configuration, Docker, PostgreSQL, Nginx and security controls |
+| [Technical Evidence](evidence/README.md) | Six original laboratory validation screenshots |
+
+---
+
 ## Project Overview
 
 This project documents the design, optimization, deployment and security hardening of a containerized Next.js backend within a private laboratory infrastructure.
