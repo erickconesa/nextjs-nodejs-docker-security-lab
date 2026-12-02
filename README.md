@@ -290,18 +290,48 @@ A complete host reboot and reverse proxy recreation were not performed. Firewall
 
 ## Technical Evidence
 
-Six original technical evidence captures were collected during the laboratory implementation.
+Six original screenshots documenting the implementation and technical validation of the project.
 
-| Evidence | Description |
-|---|---|
-| EV-01.1 | Multi-stage Dockerfile |
-| EV-01.2 | Successful production compilation |
-| EV-01.3 | Docker image size comparison |
-| EV-02.1 | Network isolation and security validation |
-| EV-02.2 | Application startup and encrypted database connectivity |
-| EV-02.3 | HTTPS application validation |
+### CT-01 — Optimized Backend Architecture
 
-Only sanitized evidence will be included in this public repository.
+#### EV-01.1 — Multi-Stage Dockerfile
+
+![Multi-Stage Dockerfile](evidence/01-dockerfile.png)
+
+#### EV-01.2 — Successful Production Build
+
+![Production Build](evidence/02-production-build.png)
+
+#### EV-01.3 — Docker Image Optimization
+
+![Docker Image Optimization](evidence/03-image-optimization.png)
+
+**Final image size: 134.11 MB — 47.07% reduction.**
+
+---
+
+### CT-02 — Private Deployment and Security
+
+#### EV-02.1 — Network Isolation and Security
+
+![Network Security](evidence/04-network-security.png)
+
+#### EV-02.2 — Encrypted PostgreSQL Connectivity
+
+![PostgreSQL TLS](evidence/05-postgresql-tls.png)
+
+#### EV-02.3 — HTTPS Functional Validation
+
+![HTTPS Validation](evidence/06-https-validation.png)
+
+---
+
+[View detailed technical evidence](evidence/README.md)
+
+[View technical implementation](docs/implementation.md)
+
+[View configuration reference](configs/README.md)
+
 
 ## Skills Demonstrated
 
