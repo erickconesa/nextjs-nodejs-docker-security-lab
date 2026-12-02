@@ -1,0 +1,106 @@
+
+# ==========================================
+# ASIR WEEK 07 - SECURE BACKEND DEPLOYMENT
+# ==========================================
+
+# Node.js dependencies
+node_modules/
+.npm/
+.pnpm-store/
+
+# Next.js build output
+.next/
+out/
+dist/
+build/
+next-env.d.ts
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Secrets and sensitive information
+secrets/
+credentials/
+private/
+*.secret
+*.password
+
+# TLS certificates and private keys
+certs/
+certificates/
+*.key
+*.pem
+*.crt
+*.csr
+*.p12
+*.pfx
+*.jks
+
+# Docker sensitive configuration
+compose.override.yaml
+docker-compose.override.yml
+docker-compose.override.yaml
+
+# Database files and backups
+*.sql
+*.dump
+*.sqlite
+*.sqlite3
+*.db
+postgres-data/
+pgdata/
+
+# Infrastructure backups
+backups/
+backup/
+*.bak
+*.old
+*.tar
+*.tar.gz
+*.zip
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Private firewall configurations
+security/private/
+security/backups/
+*ruleset-backup*
+*iptables-backup*
+*nftables-backup*
+
+# Testing and coverage
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+
+# IDE and editors
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Confidential documentation
+docs/private/
+evidence/private/
+*.pdf
+
+# TypeScript build information
+*.tsbuildinfo
